@@ -9,6 +9,7 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/Core/Sr
 add_executable(CLI_AudioPlayer ${SOURCES})
 
 target_include_directories(CLI_AudioPlayer PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/Inc"
     "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src"
     "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src/CLI"
 )

@@ -5,8 +5,10 @@
 #include <stdarg.h>
 #include <stdio.h>
 
+#include "AsciiArt.h"
 /************************************************************************************* LOCALS  */
 HANDLE AudioPlayerConsole;
+
 
 
 /**
@@ -35,7 +37,7 @@ CLI_StatusTypeDef CLI_Init(void)
     // SetConsoleTextAttribute(AudioPlayerConsole, 100); 
 
 
-    SerialPrint("AudioPlayer Starting");
+    SerialPrint("%s", AUDIO_PLAYER_STARTUP);
     
     return CLI_INIT_OK;
 }

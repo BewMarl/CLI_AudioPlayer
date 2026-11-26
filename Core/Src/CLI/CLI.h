@@ -2,7 +2,7 @@
 
 #ifndef CLI_H
 #define CLI_H
-
+#include "stdint.h"
 
 typedef enum {
     CLI_INIT_ERROR,
