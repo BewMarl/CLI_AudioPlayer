@@ -9,6 +9,13 @@
 /************************************************************************************* LOCALS  */
 HANDLE AudioPlayerConsole;
 
+//TODO Create StateMachine Menu  
+/*
+        Playlist List 
+        View Now Playing 
+        Settings 
+
+*/
 
 
 /**
